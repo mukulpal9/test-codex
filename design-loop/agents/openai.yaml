@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Loop"
+  short_description: "Iterate designs with fresh-context critics"
+  default_prompt: "Use $design-loop to compare my work against a real-world reference and iterate until the critics pass."
